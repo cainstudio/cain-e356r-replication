@@ -1,0 +1,16 @@
+{
+ "schema": "cain42.evidence.manifest.v1",
+ "bundle": "e356r-superorganism-replication-2026-12-04",
+ "study": "E356R",
+ "files": {
+  "E356R_ROWS.jsonl": "be5ea4f9674d5951cfe77a044a0685f21d72c661cd621bd3bd52fe9062a27333",
+  "E356R_SALTS.json": "0a197248b12fd5802e2bd5c6afc1db47fe5d4176068ec6363825c32034652c43",
+  "E356_PREREGISTRATION.json": "6f1f03972653709ceab76774a158c3fa2a69e6fdcc5f4f05358331b7eff4c323",
+  "E356_PREREGISTRATION_FREEZE.json": "161cecbc77bd7afdaaccf272e76829f1a5439ae3085e49bb46a020d2a17c81c3",
+  "E356_RUN_REPORT.json": "8f50ee48ff354f37e6292bc1716d8089d350bf974323e2b855d5c6c4e6089e8c",
+  "MANIFEST.json": "743730f759651016c21d7b27acf92248921d34cca2d9f9cfba75a8de7446dee2",
+  "MERKLE_ROOT.txt": "6d56949caec46345020dace14e156c3ac8b7e33faf4bcdd2d193a2bad2710cfe",
+  "README.md": "66b4d5b3ab3225a4dff9c259e2d406aa38014bea18af8f94601d0b99b50421e4",
+  "verify_e356r_offline.py": "ad96f212dabaf12b5faf603912fdea510145970524e4b4ef43106d2f9c56aa03"
+ }
+}

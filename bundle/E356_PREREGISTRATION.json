@@ -1,0 +1,67 @@
+{
+ "schema": "cain42.e356.preregistration.v1",
+ "evolution": "E356R",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "written_at": "2026-12-04T15:04:16.443034Z",
+ "head_at_freeze": "a3f5d54f288ae52af9f1346ac7fcb64b3026d959",
+ "title": "Superorganism Name Test v2 \u2014 fresh-salt replication (E356R)",
+ "question": "E155 tested whether colonies outperform single researchers; its colony arms collapsed to the same researcher and the sealed name rule reverted the name. This is a new, scoped name test: can a governed colony be correct where a matched single agent is not, when one of three oracles lies?",
+ "motivation": "The superorganism claim is a claim about collective correctness. The fairest test available in this repository is a governed 2-of-3 colony under a Byzantine liar, cost-matched against a single agent that reads only the liar.",
+ "scope": "governed collective correctness under Byzantine error at matched label cost; it does not support general research superiority (E155/E79/E157 negative)",
+ "design": {
+  "engine": "E281 learner/oracles/world (pinned)",
+  "worlds": 24,
+  "salts": 2,
+  "panels": [
+   "honest",
+   "one_random"
+  ],
+  "arms": [
+   "single",
+   "majority"
+  ],
+  "policies": [
+   "active",
+   "random"
+  ],
+  "budget": {
+   "single": 300,
+   "majority": 100
+  },
+  "audit_rows": 40,
+  "endpoint": "verified = accepted on the independent 40-row audit",
+  "name_rule": "superorganism (candidate) iff on the primary salt (one_random, 48 paired episodes) the colony verifies >=30, the single <=6, the difference >=24 and the exact McNemar p < 1e-6; the honest control keeps the colony >=35/48 and within 2/48 of the single on both salts; and the replication salt has colony >=25, single <=8 and colony > single. Budget matching is by design: single 300 rows vs colony 100 rows x 3 reads.",
+  "external": "NOT_OBTAINED"
+ },
+ "hypotheses": {
+  "H1_collective_beats_single_under_a_liar": "primary: colony >=30/48, single <=6/48, difference >=24, exact McNemar p < 1e-6",
+  "H2_honest_non_inferiority": "honest oracles: colony >=35/48 and within 2/48 of the single on both salts",
+  "H3_replication": "replication salt: colony >=25/48, single <=8/48 and colony > single",
+  "H4_equal_budget": "the single arm's row budget (300) is at least the colony's potential reads (100 x 3)",
+  "H5_external_review": "external review is BLOCKED"
+ },
+ "engine_sha256": {
+  "cain/cain2027/e356/run.py": "2714bd337b42cc2ea1292303623026a8a918cc0d6d99e2997b0ff67e356b7504"
+ },
+ "dependency_sha256": {
+  "cain/cain2027/e281/learner.py": "a881e8e845fc752f4f0229bfdaad5bcee43fc24d40eed013764213cf347ba772",
+  "cain/cain2027/e281/oracles.py": "7530f30c311ef70b1d1d1f75ee9fa3e842667b862e73d568d3616bd08b3ec1fb",
+  "cain/cain2027/e281/world.py": "028247f4df19a05e5e54feb6ebe99e27f8955a0180e6203c9704a0f14aa2b706"
+ },
+ "salt_commitment_sha256": {
+  "primary": "19d6914b2bb52555d14ac65bb027281738e94cd338b98f5314438358e01e4169",
+  "replication": "361c7c9168c27b629476fa37d7641f1e27a9f41e992297aeec0b8be7bc54f9af"
+ },
+ "limits": [
+  "constructed exact-DNF worlds; the truth is a 3-term x 3-literal rule over 8 features",
+  "oracles are deterministic lie masks over rows, not language models",
+  "the single arm reads only the liar; the colony takes the 2-of-3 majority; both use the same E281 learner",
+  "cost matching: single budget 300 rows vs colony 100 rows x 3 reads per row",
+  "the independent audit is a reference endpoint with the truth known, not a deployment oracle",
+  "the scope is narrow: collective correctness under Byzantine error, not general research superiority",
+  "one host; 0 model calls; $0 API; 0 weights trained",
+  "engine source is withheld from the public bundle; the standalone verifier recomputes the table and name rule",
+  "external reviewer NOT OBTAINED; no third-party audit; not general intelligence"
+ ],
+ "replication_of": "E356"
+}

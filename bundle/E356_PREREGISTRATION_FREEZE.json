@@ -1,0 +1,6 @@
+{
+ "schema": "cain42.e356.freeze.v1",
+ "preregistration_sha256": "6f1f03972653709ceab76774a158c3fa2a69e6fdcc5f4f05358331b7eff4c323",
+ "frozen_at": "2026-12-04T15:04:16.443034Z",
+ "note": "fresh salts generated and committed before the run; same frozen name rule as E356"
+}
